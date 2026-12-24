@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Editor",
+  "description": "Create videos and bring ideas to life with AI-assisted editing, multi-track timeline, Gemini storyboarding, auto-captions, voiceover, Reels maker, and native Media3 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
